@@ -1,10 +1,8 @@
 # Pinball Map API Wrapper for iOS and macOS
 
-## API Token Required
-
 ## Supported Endpoints
 
-An approved [pinballmap.com API token](https://pinballmap.com/api_token) is required.
+A valid [pinballmap.com API token](https://pinballmap.com/api_token) is required.
 
 ### Location Machines
 
